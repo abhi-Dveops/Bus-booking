@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bus Booking App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>🚌 BusGo</h1>
+        <button class="login-btn">Login</button>
+    </nav>
+
+    <section class="hero">
+        <div class="overlay">
+            <h2>Book Bus Tickets Easily</h2>
+            <p>Find buses, select seats & travel comfortably</p>
+
+            <div class="search-box">
+                <input type="text" placeholder="From" id="from" />
+                <input type="text" placeholder="To" id="to" />
+                <input type="date" id="date" />
+                <button onclick="searchBus()">Search Bus</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="bus-section">
+        <h2>Available Buses</h2>
+        <div id="busList" class="bus-container"></div>
+    </section>
+
+    <div id="seatModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Select Seats</h2>
+            <div class="bus-layout" id="seats"></div>
+
+            <div class="booking-form">
+                <input type="text" placeholder="Passenger Name" id="passengerName" />
+                <button onclick="confirmBooking()">Confirm Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
